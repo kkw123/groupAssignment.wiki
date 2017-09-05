@@ -17,7 +17,7 @@
 <p>+ Mobile No: 86618927</p>
 <p>+ GitHub Username: Hsinyiwang</p>
 <br>
-###What preferred methods of communication has your team decided on?###
+**What preferred methods of communication has your team decided on?**
 <p>-Trello</p>
 <p>- Whatsapp</p>
 <p>- Zoom</p>
