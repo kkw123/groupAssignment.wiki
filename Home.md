@@ -14,8 +14,9 @@
     - Lastly, the lecturer will be notified of it.
 * Role of each team member
     + Project Planning Stage
-        - **King-Wye**: Text, images and screen designs
+        - **King-Wye**: Text, images and screen designs 
         - **Yash**: Goal and audience analysis, flowchart
+        - Both of us will do the plan and report html files together
     + Developing the website
         - **King-Wye**: Template, membership links
         - **Yash**: Other pages
