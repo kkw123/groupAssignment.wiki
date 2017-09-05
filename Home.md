@@ -3,7 +3,7 @@
 <ol>
 <li>Kum King-Wye</li>
 <p>+ Mobile No: 98225210</p>
-<p>+ GitHub Username: kkw123</li></p>
+<p>+ GitHub Username: kkw123</p>
 <br>
 <li>Yash Sanjay Agarwal</li>
 <p>+ Mobile No: 98924661</p>
@@ -17,7 +17,7 @@
 <p>+ Mobile No: 86618927</p>
 <p>+ GitHub Username: Hsinyiwang</p>
 <br>
-**What preferred methods of communication has your team decided on?**
+###What preferred methods of communication has your team decided on?###
 <p>-Trello</p>
 <p>- Whatsapp</p>
 <p>- Zoom</p>
