@@ -1,5 +1,5 @@
 # Group Agreement
-**List the names, contact details and GitHub usernames of each member of your team. **
+**List the names, contact details and GitHub usernames of each member of your team.**
     - Kum King-Wye 
         + Mobile No: 98225210
         + GitHub Username: kkw123
