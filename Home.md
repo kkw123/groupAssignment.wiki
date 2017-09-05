@@ -1,18 +1,19 @@
 # Group Agreement
 **List the names, contact details and GitHub usernames of each member of your team.**
-<p>- Kum King-Wye</p>
+<ol>
+<li>Kum King-Wye</li>
 <p>+ Mobile No: 98225210</p>
-<p>+ GitHub Username: kkw123</p>
+<p>+ GitHub Username: kkw123</li></p>
 <br>
-<p>- Yash Sanjay Agarwal</p>
+<li>Yash Sanjay Agarwal</li>
 <p>+ Mobile No: 98924661</p>
 <p>+ GitHub Username: yash590</p>
 <br>
-<p>- Deborah Chew</p>
+<li>Deborah Chew</li>
 <p>+ Mobile No: 98770723</p>
 <p>+ GitHub Username: LaPet1558</p>
 <br>
-<p>- Hsin Yi Wang</p>
+<li>Hsin Yi Wang</li>
 <p>+ Mobile No: 86618927</p>
 <p>+ GitHub Username: Hsinyiwang</p>
 <br>
